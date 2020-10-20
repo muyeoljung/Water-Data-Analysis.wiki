@@ -50,4 +50,4 @@
 ![HM18_Discharge](https://user-images.githubusercontent.com/53538067/96638301-ced25b00-1317-11eb-8dd3-175f1f956a2c.png)
 
  * Temperature: 
-![rplot](https://user-images.githubusercontent.com/53538067/96640662-66857880-131b-11eb-8beb-b08cc8fc4694.png)
+![TS_Andong](https://user-images.githubusercontent.com/53538067/96644375-e3ffb780-1320-11eb-9f0a-7ae80b67a00b.png)
