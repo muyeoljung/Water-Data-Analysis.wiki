@@ -29,7 +29,7 @@
 * 2016 summer relatively dry with Spring and Autumn seeing rise in precipitation
  
 ## Yearly Precipitation
-![H_Yearly_Prep_by_Station](https://user-images.githubusercontent.com/53538067/96636914-d98bf080-1315-11eb-862d-924057343741.png)
+![H_Yearly_Prep_by_Station](https://user-images.githubusercontent.com/53538067/96646388-f9c2ac00-1323-11eb-9705-786a700a924b.png)
 * As we see above, 2015 is one of the driest years with 2001 and 2008 in all climate stations.
 
 
