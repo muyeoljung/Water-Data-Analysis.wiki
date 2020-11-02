@@ -1,6 +1,6 @@
 ## Climate Data Metadata
 <img src="https://user-images.githubusercontent.com/53538067/97708718-252a6100-1ab1-11eb-9ca8-41ff40caea68.png" width="500">
-<img src="https://user-images.githubusercontent.com/53538067/97716156-2d879980-1abb-11eb-8b30-01a3c7f38746.png" width="600">
+<img src="https://user-images.githubusercontent.com/53538067/97716156-2d879980-1abb-11eb-8b30-01a3c7f38746.png" width="700">
 
 
 * 16 Climate Stations across the Nakdong Catchment
