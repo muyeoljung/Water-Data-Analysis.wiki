@@ -1,4 +1,4 @@
-# Climate Data
+## Climate Data Metadata
 <img src="https://user-images.githubusercontent.com/53538067/97708718-252a6100-1ab1-11eb-9ca8-41ff40caea68.png" width="500">
 <img src="https://user-images.githubusercontent.com/53538067/97716156-2d879980-1abb-11eb-8b30-01a3c7f38746.png" width="600">
 
@@ -42,7 +42,7 @@
 
 ### Time Series Decomposition
 * Average Daily Low, Mean, High daily Temperature by day over time
-* Perform TS Decompositions
+* Perform TS Decomposition
 ![W_Temp_Intp_Group_Day_TS_Analysis](https://user-images.githubusercontent.com/53538067/97755569-5460c280-1af1-11eb-85bd-be12d348bbfc.png)
   * Trend: fluctuating and gradually increasing
   * High Daily Temperature have bigger variations
@@ -50,4 +50,19 @@
 ![W_Temp_Intp_Group_Day_TS_Trend](https://user-images.githubusercontent.com/53538067/97760300-b5d95f00-1afa-11eb-85dd-cd7d60bba6e4.png)
   * Slope in equations: High > Mean > Low, but very marginal
 
+#### Does Temperature see any temporal/spatial variations?
+##### First, How Low, Mean, High Monthly Temp data look like?
+![W_Temp_Intp_Month_TS_C_High_Mean_Line](https://user-images.githubusercontent.com/53538067/97913889-e8779780-1d46-11eb-9084-f53012b884ec.png)
+![W_Temp_Intp_Month_TS_C_Mean_Line](https://user-images.githubusercontent.com/53538067/97913890-e9a8c480-1d46-11eb-9ae5-db9f22bbe57a.png)
+![W_Temp_Intp_Month_TS_C_Low_Mean_Line](https://user-images.githubusercontent.com/53538067/97913891-e9a8c480-1d46-11eb-9dee-80f90e57cd59.png)
+   * They appear to have behaved similarly.
+   * However, it's hard to tell any difference from this at naked eye.
+##### TS Clustering: Dissimilarity and grouping
+   * Perform Time Series Clustering Analysis for Monthly Temperature by weather stations
+   * Monthly Data from 2002 to 2018 across 16 Stations (2 excluded)
+###### 1) Dissimilarity: Correlation based dissimilarity for TS Clustering
+
+###### 2) Grouping
+   * North - South Division is seen, but the difference is marginal
+   * 
 
