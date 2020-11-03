@@ -32,6 +32,7 @@
 * 2013 and 2015: driest summer (below 500 mm)
 * 2001, 2008, 2013, 2015: dry summer
 * 2016 summer relatively dry with Spring and Autumn seeing rise in precipitation
+* Winter has been stable in precipitation
  
 ### Yearly Precipitation
 ![W_Prec_Yearly_Prep_Station](https://user-images.githubusercontent.com/53538067/98046729-a15ed480-1e22-11eb-99b9-987007cafff3.png)
@@ -39,10 +40,18 @@
 
 ### Cumulative Precipitation
 ![W_Prec_Cumulative_Prep_Diatom](https://user-images.githubusercontent.com/53538067/98046814-c2272a00-1e22-11eb-8d5e-bfba4b52fffd.png)
+  * 2003 Wettest year
+  * 2015, 2017 dry years
+  * During Diatom Survey, precipitation is relatively rare (flat or gentle slope)
+  * Spring (5,6) has smaller variations than Autumn (9,10)
 ![W_Prec_Cumulative_Dry_Year_highlight](https://user-images.githubusercontent.com/53538067/98046811-c18e9380-1e22-11eb-8809-9e996d1f6ed6.png)
-
+  * North: 2015 Dry Period (Skyblue)
+  * South: 2017 Dry Period (Violet)
+  * Midland (3rd row): 2015, 2017 marginal (GUMI, YEOC, DAEG)
 
 ## Temperature:
+* How has air temperature changed over time?
+
 ### How daily temperatures have changed over time in study area?
 ![W_Temp_Int_TS_3Type_Site](https://user-images.githubusercontent.com/53538067/97727296-2915ad80-1ac8-11eb-9bab-5d3da1faed42.png)
 
@@ -75,9 +84,13 @@
    * North - South Division is seen.
 
 ## Discharge
+
 ### Metadata
 ![D_Etc_Discharge_Data_Coverage](https://user-images.githubusercontent.com/53538067/98047639-2d253080-1e24-11eb-8d49-d5c7aeb7de90.png)
 * Daily Discharge Data, but non consistent until 2010
-* Convert it to Monthly Mean Discharge
+* Convert to Monthly Mean Discharge
+
 ### Monthly Mean Discharge in the main river
 ![D_Dis_ND_Year_Box_Log](https://user-images.githubusercontent.com/53538067/98047643-2dbdc700-1e24-11eb-9c60-82367838cd16.png)
+* Some observations have suspicious records.
+* Need to have a look at them.
