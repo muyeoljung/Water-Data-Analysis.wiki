@@ -58,12 +58,15 @@
 ### Time Series Decomposition
 * Average Daily Low, Mean, High daily Temperature by day over time
 * Perform TS Decomposition
-![W_Temp_Intp_Group_Day_TS_Analysis](https://user-images.githubusercontent.com/53538067/97755569-5460c280-1af1-11eb-85bd-be12d348bbfc.png)
+![W_Temp_Intp_Whole_Area_Time_Series_Analysis](https://user-images.githubusercontent.com/53538067/99464908-253fb300-2931-11eb-8473-30ed1700f948.png)
   * Trend: fluctuating and gradually increasing
   * High Daily Temperature have bigger variations
+
 #### Trend in Temperatures
-![W_Temp_Intp_Group_Day_TS_Trend](https://user-images.githubusercontent.com/53538067/97760300-b5d95f00-1afa-11eb-85dd-cd7d60bba6e4.png)
+![W_Temp_Intp_Whole_Area_TS_Trend](https://user-images.githubusercontent.com/53538067/99464912-2670e000-2931-11eb-90a1-6489ec278a4d.png)
   * Slope in equations: High > Mean > Low, but very marginal
+  * Trend Test
+![W_Temp_Intp_Whole_Area_Time_Series_Trend_Test_Result](https://user-images.githubusercontent.com/53538067/99464911-25d84980-2931-11eb-9dbe-e5e8ec3eab5a.JPG)
 
 #### Do Temperatures see any temporal/spatial variations?
 ##### First, How Low, Mean, High Monthly Temp data look like?
@@ -82,15 +85,3 @@
 ###### 2) Grouping
 ![W_Temp_Intp_Month_TS_C_dendro1](https://user-images.githubusercontent.com/53538067/98047400-ba1bba00-1e23-11eb-9582-454432854dd0.png)
    * North - South Division is seen.
-
-## Discharge
-
-### Metadata
-![D_Etc_Discharge_Data_Coverage](https://user-images.githubusercontent.com/53538067/98047639-2d253080-1e24-11eb-8d49-d5c7aeb7de90.png)
-* Daily Discharge Data, but non consistent until 2010
-* Convert to Monthly Mean Discharge
-
-### Monthly Mean Discharge in the main river
-![D_Dis_ND_Year_Box_Log](https://user-images.githubusercontent.com/53538067/98047643-2dbdc700-1e24-11eb-9c60-82367838cd16.png)
-* Some observations have suspicious records.
-* Need to have a look at them.
